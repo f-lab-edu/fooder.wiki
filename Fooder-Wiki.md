@@ -1,3 +1,6 @@
+> 작성자 : Ryumina  
+> 작성일 : 2024.03.31
+  
 # Project - Fooder Wiki
 
 
