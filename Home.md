@@ -1,1 +1,1 @@
-Welcome to the Fooder wiki!
+Project Fooder Wiki Home
